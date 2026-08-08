@@ -44,7 +44,7 @@ A modern and responsive **Smart Business Dashboard System** designed to help bus
 
 ### Development Tools
 
-* Visual Studio Code
+* Android Studio
 * Git
 * GitHub
 * Vite
