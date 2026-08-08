@@ -34,24 +34,21 @@ A modern and responsive **Smart Business Dashboard System** designed to help bus
 
 ## 🛠️ Technologies Used
 
-### Frontend
-
-* HTML
-* CSS
-* JavaScript
-* React.js
-* Material UI
+* Language: Java
+* UI Framework: Android XML
+* Design System: Google Material Design 3
+* Navigation: Android Intent System 
 
 ### Development Tools
 
 * Android Studio
 * Git
 * GitHub
-* Vite
+* Appetize.io
 
 ### Deployment
 
-* Vercel / GitHub Pages
+* Appetize.io / GitHub Pages
 
 ---
 
