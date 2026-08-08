@@ -1,4 +1,4 @@
-# 📊 Smart Business Dashboard System AP (Growth Grid)
+# <img width="50" height="40" alt="image" src="https://github.com/user-attachments/assets/b578dfeb-cd03-4d19-bf1c-d7d4fff4c873" />  Smart Business Dashboard System AP (Growth Grid)
 
 A modern and responsive **Smart Business Dashboard System** designed to help businesses efficiently manage, monitor, and visualize their day-to-day business records. The system provides an interactive dashboard for tracking transactions, organizing business data, and presenting important information through a clean and user-friendly interface.
 
